@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sleep-disorder-detector.streamlit.app/"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open in Streamlit"></a>
+  <a href="https://sleep-disorder-detector.streamlit.app"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open in Streamlit"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-blue?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/scikit--learn-ML-orange?logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
@@ -23,7 +23,7 @@ This project uses machine learning to predict whether a person has **no sleep di
 
 ## Live demo
 
-**Live app:** [YOUR-APP-URL.streamlit.app](https://YOUR-APP-URL.streamlit.app)
+**Live app:** [sleep-disorder-detector.streamlit.app](https://sleep-disorder-detector.streamlit.app)
 
 <!-- To add a demo animation: record your screen while using the app, save it as demo.gif,
      upload it to this repo, then delete these comment lines so the image below appears. -->
@@ -160,7 +160,9 @@ Every tuned model easily beats the baselines. Macro-F1 is the main metric becaus
 
 ---
 
-## Author
+## Authors
 
 **Eleni Mekonnen** · [@404El](https://github.com/404El)
+M.S. Computer Science, Virginia State University
+**Joanna Estrada**
 M.S. Computer Science, Virginia State University
